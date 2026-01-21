@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Muskaan Agarwal | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Analytics (ADD YOUR ID LATER) -->
+
+<style>
+:root {
+  --primary:#1f2933;
+  --accent:#2563eb;
+  --soft:#f4f6f8;
+}
+
+body {
+  margin:0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color:var(--primary);
+  background:var(--soft);
+  line-height:1.6;
+}
+
+header {
+  background:#fff;
+  padding:70px 12%;
+  border-bottom:1px solid #e5e7eb;
+}
+
+header h1 {
+  font-size:2.8rem;
+  margin:0;
+}
+
+header p {
+  max-width:700px;
+  font-size:1.1rem;
+  margin-top:12px;
+}
+
+nav {
+  margin-top:25px;
+}
+
+nav a {
+  margin-right:25px;
+  text-decoration:none;
+  color:var(--accent);
+  font-weight:500;
+}
+
+section {
+  padding:60px 12%;
+}
+
+.card {
+  background:#fff;
+  padding:30px;
+  border-radius:10px;
+  margin-bottom:30px;
+  transition:transform .3s ease;
+}
+
+.card:hover {
+  transform:translateY(-4px);
+}
+
+h2 {
+  font-size:2rem;
+  margin-bottom:25px;
+}
+
+.timeline-item {
+  border-left:3px solid var(--accent);
+  padding-left:20px;
+  margin-bottom:25px;
+}
+
+.tag {
+  display:inline-block;
+  background:#e8efff;
+  color:#1e40af;
+  padding:6px 12px;
+  border-radius:20px;
+  font-size:0.85rem;
+  margin:5px 5px 0 0;
+}
+
+.toggle {
+  cursor:pointer;
+  color:var(--accent);
+  font-weight:500;
+}
+
+.hidden {
+  display:none;
+}
+
+footer {
+  background:#111827;
+  color:#fff;
+  text-align:center;
+  padding:35px;
+}
+</style>
+
+<script>
+function toggle(id){
+  const el=document.getElementById(id);
+  el.classList.toggle("hidden");
+}
+</script>
+</head>
+
+<body>
+
+<header>
+<h1>Muskaan Agarwal</h1>
+<p>
+BBA (Business Analytics) student at Christ University with hands-on experience in
+operations, stakeholder coordination, training delivery, and analytical tools.
+I work best at the intersection of <b>people, process, and clarity</b>.
+</p>
+
+<nav>
+<a href="#about">About</a>
+<a href="#academics">Academics</a>
+<a href="#experience">Experience</a>
+<a href="#leadership">Leadership</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section id="about">
+<h2>How I Work</h2>
+<div class="card">
+<p>
+I approach work with a structured mindset — understanding context first,
+identifying constraints, and then executing with precision.
+My experience spans live event operations, academic training delivery,
+and analytics-based coursework, which has trained me to stay composed
+under pressure while maintaining attention to detail.
+</p>
+</div>
+</section>
+
+<section id="academics">
+<h2>Academic Journey</h2>
+
+<div class="timeline-item">
+<b>BBA – Business Analytics</b><br>
+Christ (Deemed to be University), Bangalore<br>
+79.33% | 2023 – 2026  
+<br><span class="tag">Merit Scholarship</span>
+</div>
+
+<div class="timeline-item">
+<b>Higher Secondary (CBSE)</b><br>
+G.D. Goenka Public School<br>
+88.80%
+</div>
+
+<div class="timeline-item">
+<b>Secondary School (CBSE)</b><br>
+92.33% | Academic Excellence Award
+</div>
+</section>
+
+<section id="experience">
+<h2>Professional Experience</h2>
+
+<div class="card">
+<b>Event Management Intern – Akshara Communications</b><br>
+Lucknow | Apr 2025 – Jun 2025  
+<p>
+Worked on proposal drafting, client communication, and on-ground execution
+for high-stakes events involving government approvals.
+</p>
+<span class="toggle" onclick="toggle('exp1')">View impact ↓</span>
+<div id="exp1" class="hidden">
+<ul>
+<li>Drafted 10+ client proposals and quotations</li>
+<li>Handled real-time issue resolution during live events</li>
+<li>Coordinated logistics, vendors, and stakeholder timelines</li>
+</ul>
+</div>
+</div>
+
+<div class="card">
+<b>Intern – Upkriti (Non-Profit)</b><br>
+Bangalore | Aug 2023 – Oct 2023
+<p>
+Supported awareness campaigns and outreach programs across diverse communities.
+</p>
+<span class="toggle" onclick="toggle('exp2')">View contribution ↓</span>
+<div id="exp2" class="hidden">
+<ul>
+<li>Managed logistics and on-ground coordination</li>
+<li>Facilitated engagement with underprivileged groups</li>
+<li>Supported advocacy and inclusivity initiatives</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="leadership">
+<h2>Leadership & Responsibility</h2>
+
+<div class="card">
+<b>Peer Trainer – CAPS, Christ University</b><br>
+<p>
+Delivered structured training sessions on communication, interviews,
+and group discussions while mentoring junior students.
+</p>
+<ul>
+<li>20+ training sessions conducted</li>
+<li>Mentored 50+ trainees</li>
+<li>Best Volunteer of the Year</li>
+</ul>
+</div>
+
+<div class="card">
+<b>Moderator – Placement & Career Guidance Cell</b>
+<p>
+Moderated and coordinated structured group discussion simulations
+aligned with industry assessment standards.
+</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills Snapshot</h2>
+
+<div class="card">
+<b>Communication & Client Handling</b><br>
+<span class="tag">Issue Resolution</span>
+<span class="tag">Email & Chat Support</span>
+<span class="tag">Public Speaking</span>
+</div>
+
+<div class="card">
+<b>Analytics & Tools</b><br>
+<span class="tag">Excel</span>
+<span class="tag">SPSS</span>
+<span class="tag">SQL (Basic)</span>
+<span class="tag">Power BI</span>
+<span class="tag">Tableau</span>
+</div>
+
+<div class="card">
+<b>Leadership & Process</b><br>
+<span class="tag">Mentoring</span>
+<span class="tag">Stakeholder Coordination</span>
+<span class="tag">Time Management</span>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="card">
+<p>
+📍 Bangalore, India<br>
+📧 agarwalmuskaan07@gmail.com<br>
+🔗 <a href="https://www.linkedin.com/in/muskaan-contact" target="_blank">LinkedIn Profile</a>
+</p>
+</div>
+</section>
+
+<footer>
+© 2026 Muskaan Agarwal | Portfolio
+</footer>
+
+</body>
+</html>
