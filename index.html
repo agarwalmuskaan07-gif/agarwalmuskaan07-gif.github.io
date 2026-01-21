@@ -8,101 +8,123 @@
 <!-- Google Analytics (ADD YOUR ID LATER) -->
 
 <style>
-:root {
-  --primary:#1f2933;
-  --accent:#2563eb;
-  --soft:#f4f6f8;
+:root{
+  --bg-dark:#0f172a;
+  --bg-light:#111827;
+  --card:#1f2937;
+  --accent:#6366f1;
+  --text:#e5e7eb;
+  --muted:#9ca3af;
 }
 
-body {
+body{
   margin:0;
-  font-family: "Segoe UI", system-ui, sans-serif;
-  color:var(--primary);
-  background:var(--soft);
-  line-height:1.6;
+  font-family: "Inter", system-ui, sans-serif;
+  background:linear-gradient(160deg,#020617,#0f172a);
+  color:var(--text);
 }
 
-header {
-  background:#fff;
-  padding:70px 12%;
-  border-bottom:1px solid #e5e7eb;
+header{
+  padding:90px 12%;
+  background:
+    radial-gradient(circle at top left,rgba(99,102,241,.25),transparent 40%),
+    radial-gradient(circle at bottom right,rgba(56,189,248,.15),transparent 40%);
 }
 
-header h1 {
-  font-size:2.8rem;
+header h1{
+  font-size:3.2rem;
   margin:0;
+  letter-spacing:-1px;
 }
 
-header p {
-  max-width:700px;
-  font-size:1.1rem;
-  margin-top:12px;
+header p{
+  max-width:720px;
+  font-size:1.15rem;
+  color:var(--muted);
+  margin-top:18px;
 }
 
-nav {
-  margin-top:25px;
+nav{
+  margin-top:35px;
 }
 
-nav a {
-  margin-right:25px;
+nav a{
+  margin-right:28px;
   text-decoration:none;
-  color:var(--accent);
-  font-weight:500;
+  color:var(--text);
+  position:relative;
 }
 
-section {
-  padding:60px 12%;
+nav a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:0;
+  height:2px;
+  background:var(--accent);
+  transition:.3s;
 }
 
-.card {
-  background:#fff;
-  padding:30px;
-  border-radius:10px;
+nav a:hover::after{
+  width:100%;
+}
+
+section{
+  padding:70px 12%;
+}
+
+h2{
+  font-size:2.1rem;
   margin-bottom:30px;
-  transition:transform .3s ease;
 }
 
-.card:hover {
-  transform:translateY(-4px);
+.card{
+  background:linear-gradient(145deg,#1f2937,#020617);
+  border:1px solid rgba(255,255,255,.05);
+  padding:32px;
+  border-radius:16px;
+  margin-bottom:30px;
+  transition:.35s;
 }
 
-h2 {
-  font-size:2rem;
-  margin-bottom:25px;
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 20px 40px rgba(0,0,0,.4);
 }
 
-.timeline-item {
+.timeline-item{
   border-left:3px solid var(--accent);
-  padding-left:20px;
-  margin-bottom:25px;
+  padding-left:22px;
+  margin-bottom:30px;
+  color:var(--muted);
 }
 
-.tag {
+.tag{
   display:inline-block;
-  background:#e8efff;
-  color:#1e40af;
-  padding:6px 12px;
-  border-radius:20px;
-  font-size:0.85rem;
-  margin:5px 5px 0 0;
+  padding:7px 14px;
+  border-radius:999px;
+  background:rgba(99,102,241,.15);
+  color:#c7d2fe;
+  font-size:.85rem;
+  margin:6px 6px 0 0;
 }
 
-.toggle {
+.toggle{
+  color:#a5b4fc;
   cursor:pointer;
-  color:var(--accent);
   font-weight:500;
 }
 
-.hidden {
-  display:none;
-}
+.hidden{display:none;}
 
-footer {
-  background:#111827;
-  color:#fff;
+footer{
+  padding:40px;
   text-align:center;
-  padding:35px;
+  background:#020617;
+  color:var(--muted);
 }
+  
 </style>
 
 <script>
@@ -118,9 +140,10 @@ function toggle(id){
 <header>
 <h1>Muskaan Agarwal</h1>
 <p>
-BBA (Business Analytics) student at Christ University with hands-on experience in
-operations, stakeholder coordination, training delivery, and analytical tools.
-I work best at the intersection of <b>people, process, and clarity</b>.
+I build clarity in complex environments — whether coordinating live events,
+training peers, or working with data.  
+My strength lies in <b>structured thinking, calm execution, and communication
+that moves work forward</b>.
 </p>
 
 <nav>
